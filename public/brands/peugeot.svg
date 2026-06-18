@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <path d="M60 10 L105 35 L105 85 L60 110 L15 85 L15 35 Z" fill="#001E50" stroke="#C5A572" stroke-width="2"/>
+  <path d="M45 55 L55 45 L65 55 L75 45 L85 55 L75 65 L65 55 L55 65 Z" fill="#C5A572"/>
+  <text x="60" y="88" text-anchor="middle" fill="#C5A572" font-family="Arial,sans-serif" font-weight="bold" font-size="10">PEUGEOT</text>
+</svg>

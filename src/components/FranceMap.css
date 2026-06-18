@@ -1,0 +1,67 @@
+.france-map-container {
+  padding: 1.5rem;
+}
+
+.france-map-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.france-map-header h3 {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.map-legend {
+  display: flex;
+  gap: 1rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.france-map-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.france-svg {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.map-point-group {
+  cursor: pointer;
+}
+
+.map-point-group:hover .map-pulse {
+  opacity: 0.35;
+}
+
+@keyframes map-pulse {
+  0%, 100% { r: 14; opacity: 0.15; }
+  50% { r: 20; opacity: 0.08; }
+}
+
+.map-pulse {
+  animation: map-pulse 2s ease-in-out infinite;
+}

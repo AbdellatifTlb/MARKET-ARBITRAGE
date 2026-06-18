@@ -1,0 +1,29 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.badge-buy_now {
+  background-color: var(--status-buy-now-bg);
+  color: var(--status-buy-now);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.badge-watch {
+  background-color: var(--status-watch-bg);
+  color: var(--status-watch);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.badge-ignore {
+  background-color: var(--status-ignore-bg);
+  color: var(--status-ignore);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
