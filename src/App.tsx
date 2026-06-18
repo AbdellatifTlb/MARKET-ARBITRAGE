@@ -6,6 +6,7 @@ import { FilterBar } from './components/FilterBar';
 import { FranceMap } from './components/FranceMap';
 import { Navigation } from './components/Navigation';
 import { DetailModal } from './components/DetailModal';
+import ChatWidget from './components/ChatWidget';
 import './App.css';
 
 function App() {
@@ -267,6 +268,9 @@ function App() {
       {selectedCar && (
         <DetailModal opportunity={selectedCar} onClose={() => setSelectedCar(null)} />
       )}
+
+      {/* ── Chat Widget ── */}
+      <ChatWidget />
     </div>
   );
 }
